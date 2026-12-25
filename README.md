@@ -26,7 +26,7 @@ I'm a Full Stack Software Engineer with 5+ years of experience designing, buildi
 - **TaskFlow Pro:** Collaborative task and workflow management with RBAC and real-time status updates (`Node.js`, `React`, `PostgreSQL`, `JWT`, `Socket.IO`)
 - **Real-Time Monitoring Dashboards:** Live WebSocket event pipelines and operational metrics views (`Node.js`, `Socket.IO`, `React`, `PostgreSQL`)
 - **HRMS & Attendance Management:** Employee records, attendance workflows, RBAC, and automated PDF/Excel exports (`Node.js`, `PostgreSQL`, `Sequelize`, `JWT`, `EJS/React`)
-- **Banas Route Optimization:** Route-processing APIs, stop sequencing, and operational reporting (`Node.js`, `Express.js`, `PostgreSQL`)
+- **Route Optimization:** Route-processing APIs, stop sequencing, and operational reporting (`Node.js`, `Express.js`, `PostgreSQL`)
 
 ### Links
 
